@@ -178,3 +178,8 @@ python tools/build_release.py installer  # 只出安装包（需要先有目录�
 **安装包被杀软删了 / 提示“文件正在使用”？** 卡巴斯基等对未签名的大体积自解压 exe 很敏感。
 本项目已改为「安装向导 exe + payload 目录」的形式，扫描压力小很多；若仍被拦，请把 `release\` 或安装目录加入信任。
 便携版同理，必要时改用 `-portable.zip` 里的目录版。
+
+## 许可
+
+[MIT License](LICENSE) © 2026 Serinder
+
