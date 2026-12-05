@@ -1,0 +1,72 @@
+# ---------------- Python ----------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---------------- 虚拟环境 ----------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---------------- 测试 / 类型检查缓存 ----------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# ---------------- 打包产物 ----------------
+# PyInstaller
+*.spec.bak
+# 发布物（由 tools/build_release.py 生成到 release/）
+release/
+dist/
+*.exe
+*.msi
+*.zip
+
+# ---------------- 运行期产物 ----------------
+# 自检 / 截图脚本生成的图片（docs/ 里的正式截图需要保留）
+cache/
+*.log
+*.tmp
+
+# ---------------- 编辑器 / 系统 ----------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*.workbuddy
+*~
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
